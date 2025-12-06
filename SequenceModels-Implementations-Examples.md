@@ -34,8 +34,9 @@ To clarify important things:
 - The argument of various constructors are passed as dictionary. for every layer the d_model argument which is reduntant, must be omitted as the model already passes it to the various layers!
 
 > [!NOTE]
-> Most of the arguments I passed here can't be left by default in the case you're building a simple 1d auto-regressive model such as an llm
-> to be precise (arg: default_value): pos_encoder=True, embedder=EasyEmbedder, unembedder=UnbiasedLinear, spatial_mixer=MultiHeadAttention, spatial_args=
+> Most of the arguments I passed here can't be left by default in the case you're building a simple 1d auto-regressive model such as an llm.
+>
+> To be precise (arg: default_value): pos_encoder=True, embedder=EasyEmbedder, unembedder=UnbiasedLinear, spatial_mixer=MultiHeadAttention, spatial_args=
 > {'causal': True, 'n_heads': 8}, rope=False
 
 ## Implementation of a simple KroneckerMixer:
