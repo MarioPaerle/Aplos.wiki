@@ -41,9 +41,9 @@ To clarify important things:
 
 ## Implementation of a simple KroneckerMixer:
 
+```python
 from Vathos.blocks import *
 from Vathos.torch_layers.Kroneckers import KroneckerMixer1
-```python
 model = SequenceModel(
         vocab_size=VOCAB_SIZE,
         d_model=D_MODEL,
@@ -63,6 +63,8 @@ model = SequenceModel(
 ## Implementation of a classification ViT:
 
 ```python
+from Vathos.blocks import *
+
 self.model = SequenceModel(
             vocab_size=n_class,
             d_model=d_model,
